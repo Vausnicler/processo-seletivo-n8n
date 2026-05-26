@@ -1,4 +1,4 @@
-# Automação de Processo Seletivo com n8n
+# Processo Seletivo Automatizado com n8n
 
 Automação desenvolvida com n8n para gerenciamento de candidatos em processos seletivos.
 
@@ -24,11 +24,48 @@ Automação desenvolvida com n8n para gerenciamento de candidatos em processos s
 4. Separação entre aprovados e reprovados
 5. Envio automatizado de emails
 
-## Observações
+## Estrutura do Workflow
 
-Este workflow foi anonimizado para fins de demonstração e portfólio.
-Nenhuma credencial ou dado sensível está incluído no repositório.
+* Schedule Trigger
+* Google Sheets
+* IF Condition
+* Split In Batches
+* Aggregate
+* Gmail
+* Wait
+
+## Objetivo
+
+Demonstrar conhecimentos em:
+
+* automação de processos
+* integração entre APIs
+* workflows no n8n
+* manipulação de dados
+* automação de emails
+
+## Segurança
+
+Este projeto foi anonimizado para fins de demonstração e portfólio.
+
+Nenhuma credencial, webhook ou dado sensível foi incluído.
 
 ## Preview
 
-Adicione aqui uma captura do workflow exportado pelo n8n.
+Adicione uma captura de tela do workflow na pasta `/assets`.
+
+Exemplo:
+
+![Workflow Preview](assets/workflow-preview.png)
+
+## Como importar no n8n
+
+1. Abra o n8n
+2. Clique em “Import workflow”
+3. Selecione o arquivo `workflow.json`
+4. Configure suas credenciais Google
+5. Execute o fluxo
+
+## Autor
+
+Desenvolvido por Vausnicler.
